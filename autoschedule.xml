@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<autoschedule version="1.0" group="LocalStorageGroup">
+  <scheduledPresentation>
+    <presentationToSchedule>
+      <name>damscenarios</name>
+      <fileName>damscenarios.bpf</fileName>
+      <filePath>C:\Users\WebDev\Desktop\Dam Scenarios BrightSign\Final\damscenarios.bpf</filePath>
+    </presentationToSchedule>
+    <dateTime>2012-10-18T00:00:00</dateTime>
+    <duration>1440</duration>
+    <allDayEveryDay>True</allDayEveryDay>
+    <recurrence>False</recurrence>
+    <recurrencePattern>Daily</recurrencePattern>
+    <recurrencePatternDaily>EveryDay</recurrencePatternDaily>
+    <recurrencePatternDaysOfWeek>16</recurrencePatternDaysOfWeek>
+    <recurrenceStartDate>2012-10-18T00:00:00</recurrenceStartDate>
+    <recurrenceGoesForever>True</recurrenceGoesForever>
+    <recurrenceEndDate>2013-10-18T00:00:00</recurrenceEndDate>
+  </scheduledPresentation>
+</autoschedule>

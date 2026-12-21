@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<sync version="1.0">
+  <meta>
+    <client>
+      <enableSerialDebugging>False</enableSerialDebugging>
+      <enableSystemLogDebugging>False</enableSystemLogDebugging>
+      <playbackLoggingEnabled>no</playbackLoggingEnabled>
+      <eventLoggingEnabled>no</eventLoggingEnabled>
+      <stateLoggingEnabled>no</stateLoggingEnabled>
+      <diagnosticLoggingEnabled>no</diagnosticLoggingEnabled>
+      <uploadLogFilesAtBoot>no</uploadLogFilesAtBoot>
+      <uploadLogFilesAtSpecificTime>no</uploadLogFilesAtSpecificTime>
+      <uploadLogFilesTime>0</uploadLogFilesTime>
+    </client>
+  </meta>
+  <files>
+    <download>
+      <name>autoplay-damscenarios.xml</name>
+      <hash method="SHA1">adcf11c4cb75d7ed539f52a9df5345f864df5cc0</hash>
+      <size>57286</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+    </download>
+    <download>
+      <name>01_Attract.mov</name>
+      <hash method="SHA1">457afa6070a0c093b9bda37c30f39de0ee78cb17</hash>
+      <size>91448638</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+      <probe>1|TT=MP4|IX=Y|AC=AAC|AP=2|VC=H264|VP=1|W=1920|H=1080</probe>
+    </download>
+    <download>
+      <name>02_intro.mov</name>
+      <hash method="SHA1">525e1983f641dbfcd1c56d0480a3a48bb0b14d6c</hash>
+      <size>40702187</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+      <probe>1|TT=MP4|IX=Y|AC=AAC|AP=2|VC=H264|VP=1|W=1920|H=1080</probe>
+    </download>
+    <download>
+      <name>02_intro_menu.mov</name>
+      <hash method="SHA1">f5897810ee0a5a6c15f3abfb4eeb84e2a61a9e9f</hash>
+      <size>2392132</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+      <probe>1|TT=MP4|IX=Y|VC=H264|VP=1|W=1920|H=1080</probe>
+    </download>
+    <download>
+      <name>scen1.mov</name>
+      <hash method="SHA1">4aaffad6670a788e5024fc97685c5ecf66c6cc68</hash>
+      <size>32910644</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+      <probe>1|TT=MP4|IX=Y|AC=AAC|AP=2|VC=H264|VP=1|W=1920|H=1080</probe>
+    </download>
+    <download>
+      <name>scen2.mov</name>
+      <hash method="SHA1">ae46bf3f53e5b9b66eff35ca2affe4120aae4aa5</hash>
+      <size>97642648</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+      <probe>1|TT=MP4|IX=Y|AC=AAC|AP=2|VC=H264|VP=1|W=1920|H=1080</probe>
+    </download>
+    <download>
+      <name>scen3.mov</name>
+      <hash method="SHA1">4b835b40bd8865455203a9dfdc9e48dc14571db2</hash>
+      <size>22748389</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+      <probe>1|TT=MP4|IX=Y|AC=AAC|AP=2|VC=H264|VP=1|W=1920|H=1080</probe>
+    </download>
+    <download>
+      <name>scen1_menu_only.mov</name>
+      <hash method="SHA1">c5ba1deb9293470d4b31a58be1090d26d0ff409c</hash>
+      <size>1570361</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+      <probe>1|TT=MP4|IX=Y|VC=H264|VP=1|W=1920|H=1080</probe>
+    </download>
+    <download>
+      <name>scen2_menu_only.mov</name>
+      <hash method="SHA1">862af8432571111f166974510858dc5cc709f259</hash>
+      <size>2918642</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+      <probe>1|TT=MP4|IX=Y|AC=AAC|AP=2|VC=H264|VP=1|W=1920|H=1080</probe>
+    </download>
+    <download>
+      <name>scen3_menu_only.mov</name>
+      <hash method="SHA1">bd57e196dbbf44b80fa8b8bd1430b59d34ada7cc</hash>
+      <size>1359062</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+      <probe>1|TT=MP4|IX=Y|VC=H264|VP=1|W=1920|H=1080</probe>
+    </download>
+    <download>
+      <name>scen1a.mov</name>
+      <hash method="SHA1">09deb1d1e1937696a6a6eab76efcdc1e1e983060</hash>
+      <size>74969033</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+      <probe>1|TT=MP4|IX=Y|AC=AAC|AP=2|VC=H264|VP=1|W=1920|H=1080</probe>
+    </download>
+    <download>
+      <name>Scenario1B.mov</name>
+      <hash method="SHA1">89c0ccb096bd7bb50603a2745a5392764bf4366e</hash>
+      <size>108666236</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+      <probe>1|TT=MP4|IX=Y|AC=AAC|AP=2|VC=H264|VP=1|W=1920|H=1080</probe>
+    </download>
+    <download>
+      <name>scen1c.mov</name>
+      <hash method="SHA1">6bdbe4dc96a71f1136e7c71e0ca136a45d4f901f</hash>
+      <size>86470247</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+      <probe>1|TT=MP4|IX=Y|AC=AAC|AP=2|VC=H264|VP=1|W=1920|H=1080</probe>
+    </download>
+    <download>
+      <name>scen1_menu.mov</name>
+      <hash method="SHA1">c0236b6168243b412d93abf957f426855ecfc52c</hash>
+      <size>18054075</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+      <probe>1|TT=MP4|IX=Y|AC=AAC|AP=2|VC=H264|VP=1|W=1920|H=1080</probe>
+    </download>
+    <download>
+      <name>scen2_menu.mov</name>
+      <hash method="SHA1">62cbd1f51266a04c5b25c3cdb300f5424756372e</hash>
+      <size>25185984</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+      <probe>1|TT=MP4|IX=Y|AC=AAC|AP=2|VC=H264|VP=1|W=1920|H=1080</probe>
+    </download>
+    <download>
+      <name>scen2a.mov</name>
+      <hash method="SHA1">361db59642dd8def6d4b0820da6c9afca52fe9b9</hash>
+      <size>91342792</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+      <probe>1|TT=MP4|IX=Y|AC=AAC|AP=2|VC=H264|VP=1|W=1920|H=1080</probe>
+    </download>
+    <download>
+      <name>scen2b.mov</name>
+      <hash method="SHA1">16219505e6998f2b5d9fc4d99823a89a61fb285e</hash>
+      <size>142889992</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+      <probe>1|TT=MP4|IX=Y|AC=AAC|AP=2|VC=H264|VP=1|W=1920|H=1080</probe>
+    </download>
+    <download>
+      <name>scen2c.mov</name>
+      <hash method="SHA1">a9cd19ffe6867c0de330cd1cc596ef1e3e58015a</hash>
+      <size>262707860</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+      <probe>1|TT=MP4|IX=Y|AC=AAC|AP=2|VC=H264|VP=1|W=1920|H=1080</probe>
+    </download>
+    <download>
+      <name>scen3_menu.mov</name>
+      <hash method="SHA1">bb6d3df6bcc92fe7e65069ceb529f70990b5506b</hash>
+      <size>12940856</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+      <probe>1|TT=MP4|IX=Y|AC=AAC|AP=2|VC=H264|VP=1|W=1920|H=1080</probe>
+    </download>
+    <download>
+      <name>scen3a.mov</name>
+      <hash method="SHA1">afbc2fefcf5245e3d4c2fb12baec13db6c319b53</hash>
+      <size>77553195</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+      <probe>1|TT=MP4|IX=Y|AC=AAC|AP=2|VC=H264|VP=1|W=1920|H=1080</probe>
+    </download>
+    <download>
+      <name>scen3b.mov</name>
+      <hash method="SHA1">bf870d833746c18920b5f38cc3f4cf35ffce72b8</hash>
+      <size>72653023</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+      <probe>1|TT=MP4|IX=Y|AC=AAC|AP=2|VC=H264|VP=1|W=1920|H=1080</probe>
+    </download>
+    <download>
+      <name>autorun.brs</name>
+      <hash method="SHA1">72110f99f34d446a8962d5bb8dd8b8e197febf0d</hash>
+      <size>665520</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+    </download>
+    <download>
+      <name>autoschedule.xml</name>
+      <hash method="SHA1">153b2ca524c035666957334b4a498a5648e8cfc2</hash>
+      <size>933</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+    </download>
+    <download>
+      <name>resources.txt</name>
+      <hash method="SHA1">123580d24f72d21dbb92628f94e64a43ac0e69c1</hash>
+      <size>2299</size>
+      <link>http://bsnm.s3.amazonaws.com:80/ted/d838a75de00989358679358c7ab0bf86</link>
+    </download>
+  </files>
+</sync>
